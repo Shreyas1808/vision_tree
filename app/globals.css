@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-teal: #123E3B;
+  --color-forest-teal-dark: #0C2B29;
+  --color-forest-teal-light: #1A524E;
+  --color-leaf-green: #668A38;
+  --color-leaf-green-dark: #52702B;
+  --color-academic-gold: #C18A36;
+  --color-academic-gold-light: #D6A75A;
+  --color-warm-ivory: #F7F3E9;
+  --color-warm-ivory-soft: #FBF9F4;
+  --color-warm-ivory-deep: #ECE5D3;
+  --color-tree-bark: #432A24;
+  --color-ink: #1F2625;
+  --color-ink-muted: #4E4A45;
+
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-lato), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F7F3E9;
+  color: #1F2625;
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-serif);
+}
+
+/* Subtle restrained institutional reveal */
+@keyframes gentleFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-gentle-fade {
+  animation: gentleFadeIn 0.45s ease-out both;
+}
+
+/* Focus visibility for accessibility */
+:focus-visible {
+  outline: 2px solid #C18A36;
+  outline-offset: 2px;
+}
