@@ -29,6 +29,8 @@ export function FacilityCard({
     >
       <div className="p-4 pb-0">
         <ImagePlaceholder
+          src={facility.photoSrc}
+          alt={`${facility.title} at Vision Tree Residential School & College`}
           label={facility.photoLabel}
           aspectRatio="4/3"
           variant="facility"

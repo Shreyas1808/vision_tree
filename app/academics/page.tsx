@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { BookOpen, CheckCircle2, GraduationCap, Monitor } from "lucide-react";
-import { academicsMeta, classList } from "@/data/academics";
+import { getSiteContent } from "@/lib/cms";
 import { PageBanner } from "@/components/sections/PageBanner";
 import { SectionHeading } from "@/components/sections/SectionHeading";
 import { ImagePlaceholder } from "@/components/placeholders/ImagePlaceholder";
@@ -12,7 +12,9 @@ export const metadata: Metadata = {
     "Explore Kindergarten (LKG and UKG) and Primary Education (1st Standard to 7th Standard) at Vision Tree Residential School & College, Shikaripura.",
 };
 
-export default function AcademicsPage() {
+export default async function AcademicsPage() {
+  const { academicsMeta, classes: classList, pagePhotos } =
+    await getSiteContent();
   const kindergartenClasses = classList.filter((c) => c.stage === "Kindergarten");
 
   return (
@@ -44,10 +46,11 @@ export default function AcademicsPage() {
             </div>
             <div className="lg:col-span-5">
               <ImagePlaceholder
-                label="Classroom Learning Photograph Placeholder"
+                src={pagePhotos.academicsIntro || undefined}
+                alt="Students learning in a classroom at Vision Tree Residential School & College"
+                label="Classroom Learning at Vision Tree"
                 aspectRatio="4/3"
                 variant="campus"
-                note="Reserved space for classroom photograph"
               />
             </div>
           </div>
@@ -140,6 +143,8 @@ export default function AcademicsPage() {
               </div>
               <div className="mt-6">
                 <ImagePlaceholder
+                  src={pagePhotos.academicsPrimary || undefined}
+                  alt="Primary classroom at Vision Tree Residential School & College"
                   label="Primary Classroom Space Placeholder"
                   aspectRatio="16/10"
                   variant="campus"
@@ -230,6 +235,8 @@ export default function AcademicsPage() {
               </p>
               <div className="mt-6">
                 <ImagePlaceholder
+                  src={pagePhotos.academicsComputerLab || undefined}
+                  alt="Computer laboratory and study environment at Vision Tree"
                   label="Computer Laboratory & Study Environment Placeholder"
                   aspectRatio="16/10"
                   variant="facility"

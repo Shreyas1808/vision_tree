@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -15,15 +16,7 @@ import {
   Sun,
   Users,
 } from "lucide-react";
-import {
-  schoolHighlights,
-  schoolInfo,
-  visionMissionValues,
-  whyChoosePillars,
-} from "@/data/school";
-import { academicsMeta } from "@/data/academics";
-import { campusFacilities, hostelFacilities } from "@/data/facilities";
-import { activityAreas } from "@/data/events";
+import { getSiteContent } from "@/lib/cms";
 import { ImagePlaceholder } from "@/components/placeholders/ImagePlaceholder";
 import { SectionHeading } from "@/components/sections/SectionHeading";
 import { AdmissionCTA } from "@/components/sections/AdmissionCTA";
@@ -47,51 +40,68 @@ const pillarIcons = {
   Users,
 };
 
-export default function HomePage() {
+export default async function HomePage() {
+  const {
+    school: schoolInfo,
+    visionMissionValues,
+    highlights: schoolHighlights,
+    whyChoosePillars,
+    academicsMeta,
+    facilities: campusFacilities,
+    hostels: hostelFacilities,
+    activityAreas,
+    pagePhotos,
+  } = await getSiteContent();
+
   return (
     <>
       {/* 2. Hero Section */}
-      <section className="relative border-b border-academic-gold/30 bg-forest-teal text-white">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 py-14 sm:px-6 sm:py-18 lg:grid-cols-12 lg:gap-12 lg:px-8 lg:py-22">
-          <div className="animate-gentle-fade lg:col-span-6">
-            <p className="text-xs font-bold tracking-[0.2em] text-academic-gold-light uppercase">
+      <section className="relative flex min-h-[540px] items-center overflow-hidden border-b border-academic-gold/30 bg-forest-teal text-white sm:min-h-[600px] lg:min-h-[640px]">
+        {pagePhotos.homeHero && (
+          <Image
+            src={pagePhotos.homeHero}
+            alt={`${schoolInfo.name} campus in Shikaripura`}
+            fill
+            priority
+            unoptimized={pagePhotos.homeHero.startsWith("/api/")}
+            sizes="100vw"
+            className="object-cover object-center"
+          />
+        )}
+        <div
+          className="absolute inset-0 bg-gradient-to-b from-forest-teal-dark/72 via-forest-teal/62 to-forest-teal-dark/78"
+          aria-hidden="true"
+        />
+
+        <div className="relative z-10 mx-auto max-w-4xl px-4 py-16 text-center sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+          <div className="animate-gentle-fade flex flex-col items-center">
+            <p className="text-xs font-bold tracking-[0.2em] text-academic-gold-light uppercase drop-shadow-sm">
               {schoolInfo.groupName}
             </p>
-            <h1 className="font-heading mt-3 text-3xl leading-tight font-bold tracking-tight text-white sm:text-5xl lg:text-[3.25rem]">
+            <h1 className="font-heading mt-3 text-3xl leading-tight font-bold tracking-tight text-white drop-shadow-sm sm:text-5xl lg:text-[3.5rem]">
               {schoolInfo.tagline}
             </h1>
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-warm-ivory/90 sm:text-lg">
+            <p className="mt-5 max-w-2xl text-base leading-relaxed text-warm-ivory/95 drop-shadow-sm sm:text-lg">
               {schoolInfo.heroSupportingText}
             </p>
-            <p className="mt-3 inline-flex items-center gap-2 text-sm text-academic-gold-light">
+            <p className="mt-4 inline-flex items-center justify-center gap-2 text-sm text-academic-gold-light drop-shadow-sm">
               <MapPin className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>{schoolInfo.locationShort}</span>
             </p>
-            <div className="mt-8 flex flex-col gap-3.5 sm:flex-row">
+            <div className="mt-8 flex flex-col items-center justify-center gap-3.5 sm:flex-row">
               <Link
                 href="/about"
-                className="inline-flex items-center justify-center gap-2 rounded-md bg-academic-gold px-6 py-3.5 text-sm font-bold text-forest-teal-dark transition-colors hover:bg-academic-gold-light"
+                className="inline-flex items-center justify-center gap-2 rounded-md bg-academic-gold px-6 py-3.5 text-sm font-bold text-forest-teal-dark shadow-sm transition-colors hover:bg-academic-gold-light"
               >
                 Explore Our School
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
               <Link
                 href="/admissions#enquiry-form"
-                className="inline-flex items-center justify-center gap-2 rounded-md border border-warm-ivory/45 bg-transparent px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:border-academic-gold hover:bg-white/10"
+                className="inline-flex items-center justify-center gap-2 rounded-md border border-warm-ivory/55 bg-forest-teal-dark/40 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur-xs transition-colors hover:border-academic-gold hover:bg-forest-teal-dark/65"
               >
                 Enquire for Admission
               </Link>
-            </div>
-          </div>
-
-          <div className="lg:col-span-6">
-            <div className="rounded-xl border border-academic-gold/40 bg-forest-teal-dark/50 p-3 shadow-md">
-              <ImagePlaceholder
-                label="School Campus Photograph Placeholder"
-                aspectRatio="hero"
-                variant="campus"
-                note="Large reserved space for official Vision Tree campus photograph"
-              />
             </div>
           </div>
         </div>
@@ -103,10 +113,11 @@ export default function HomePage() {
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-5">
               <ImagePlaceholder
-                label="Campus Entrance & Academic Block Placeholder"
+                src={pagePhotos.homeWelcome || undefined}
+                alt="Vision Tree Residential School reception area featuring the official school emblem"
+                label="Vision Tree Residential School Reception"
                 aspectRatio="4/3"
                 variant="campus"
-                note="Reserved photograph space for school campus"
               />
             </div>
             <div className="lg:col-span-7">
@@ -318,23 +329,20 @@ export default function HomePage() {
             {hostelFacilities.map((hostel) => (
               <article
                 key={hostel.id}
-                className="overflow-hidden rounded-xl border border-academic-gold/35 bg-warm-ivory-soft p-6 sm:p-8"
+                className="flex flex-col justify-between overflow-hidden rounded-xl border border-academic-gold/35 bg-warm-ivory-soft p-6 sm:p-8"
               >
-                <ImagePlaceholder
-                  label={hostel.photoLabel}
-                  aspectRatio="16/10"
-                  variant="facility"
-                />
-                <p className="mt-5 text-xs font-bold tracking-wider text-leaf-green-dark uppercase">
-                  {hostel.subtitle}
-                </p>
-                <h3 className="font-heading mt-1 text-2xl font-bold text-forest-teal">
-                  {hostel.title}
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
-                  {hostel.introduction}
-                </p>
-                <div className="mt-5">
+                <div>
+                  <p className="text-xs font-bold tracking-wider text-leaf-green-dark uppercase">
+                    {hostel.subtitle}
+                  </p>
+                  <h3 className="font-heading mt-1 text-2xl font-bold text-forest-teal">
+                    {hostel.title}
+                  </h3>
+                  <p className="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
+                    {hostel.introduction}
+                  </p>
+                </div>
+                <div className="mt-5 border-t border-warm-ivory-deep pt-4">
                   <Link
                     href={`/facilities#${hostel.id}`}
                     className="inline-flex items-center gap-1.5 text-sm font-bold text-forest-teal hover:text-leaf-green-dark"
@@ -415,6 +423,8 @@ export default function HomePage() {
 
             <div className="lg:col-span-6">
               <ImagePlaceholder
+                src={pagePhotos.homeActivities || undefined}
+                alt="School events and student activities at Vision Tree"
                 label="School Events & Student Activities Photograph Placeholder"
                 aspectRatio="4/3"
                 variant="gallery"

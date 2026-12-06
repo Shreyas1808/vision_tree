@@ -1,0 +1,829 @@
+{
+  "school": {
+    "name": "Vision Tree Residential School & College",
+    "shortName": "Vision Tree",
+    "groupName": "Sangameshwara Group of Educational Institutions",
+    "tagline": "Growing Minds, Building Futures",
+    "heroSupportingText": "Welcome to Vision Tree Residential School & College, where learning, discipline and personal development come together.",
+    "locationShort": "Shikaripura, Karnataka – 577427, India",
+    "addressLines": [
+      "Vision Tree Residential School & College",
+      "[Street / Campus Address Line — Editable]",
+      "Shikaripura, Karnataka – 577427",
+      "India"
+    ],
+    "googleMapsUrl": "https://maps.app.goo.gl/JcLLNFjZvjXmWRCp6?g_st=ic",
+    "googleMapsEmbedQuery": "Shikaripura, Karnataka 577427, India",
+    "establishedYear": "[School Establishment Year]",
+    "affiliation": "[Education Board / Affiliation Details]",
+    "mediumOfInstruction": "English",
+    "contact": {
+      "phone": "[Official Phone Number]",
+      "whatsapp": "[Official WhatsApp Number]",
+      "email": "[Official Email Address]",
+      "workingHours": "[Working Hours — e.g. Monday to Saturday, Office Hours]",
+      "whatsappDigits": ""
+    },
+    "socialLinks": [
+      {
+        "label": "Facebook",
+        "url": "",
+        "placeholder": "[Official Facebook Page URL]"
+      },
+      {
+        "label": "Instagram",
+        "url": "",
+        "placeholder": "[Official Instagram Profile URL]"
+      },
+      {
+        "label": "YouTube",
+        "url": "",
+        "placeholder": "[Official YouTube Channel URL]"
+      }
+    ]
+  },
+  "visionMissionValues": {
+    "vision": "To provide skill-based education that helps students think, act, and grow into responsible citizens.",
+    "mission": "To teach every child to learn by doing, think independently, and use knowledge in real life.",
+    "coreValues": [
+      {
+        "title": "Discipline & Integrity",
+        "description": "Cultivating punctuality, honesty, and responsibility in daily conduct and study."
+      },
+      {
+        "title": "Academic Care",
+        "description": "Ensuring clear foundational understanding across Kindergarten and Primary classes."
+      },
+      {
+        "title": "Respect & Community",
+        "description": "Fostering mutual respect among students, educators, parents, and staff."
+      },
+      {
+        "title": "Wholesome Development",
+        "description": "Balancing intellectual growth with physical activity, cultural appreciation, and healthy living."
+      }
+    ],
+    "storySections": {
+      "aboutInstitution": "Vision Tree Residential School & College, under the Sangameshwara Group of Educational Institutions in Shikaripura, Karnataka, is dedicated to providing grounded education and residential care from LKG through 7th Standard. The institution brings together structured academics, attentive supervision, and traditional values in a calm, welcoming campus setting.",
+      "ourStory": "[Our Story — Editable institutional narrative describing the inspiration behind founding Vision Tree Residential School & College under the Sangameshwara Group of Educational Institutions in Shikaripura, Karnataka.]",
+      "history": "[History of the Institution — Established in [School Establishment Year]. Add verified milestones, key developments, and institutional journey here once confirmed by school management.]"
+    }
+  },
+  "highlights": [
+    {
+      "title": "LKG and UKG",
+      "subtitle": "Kindergarten Foundation",
+      "description": "Warm, structured early childhood learning focused on curiosity, language readiness, and foundational habits.",
+      "href": "/academics#kindergarten",
+      "iconName": "Sprout"
+    },
+    {
+      "title": "Classes 1st to 7th",
+      "subtitle": "Primary Education",
+      "description": "Comprehensive primary schooling building strong literacy, numeracy, discipline, and independent thinking.",
+      "href": "/academics#primary",
+      "iconName": "BookOpen"
+    },
+    {
+      "title": "Boys' & Girls' Hostels",
+      "subtitle": "Separate Residential Care",
+      "description": "Dedicated residential wings for boys and girls with structured daily routines and attentive supervision.",
+      "href": "/facilities#hostels",
+      "iconName": "Home"
+    },
+    {
+      "title": "Computer Laboratory",
+      "subtitle": "Digital Literacy",
+      "description": "Dedicated computer lab supporting hands-on digital skills and foundational computing awareness.",
+      "href": "/facilities#computer-lab",
+      "iconName": "Monitor"
+    },
+    {
+      "title": "Playground",
+      "subtitle": "Outdoor Recreation",
+      "description": "Open outdoor playground encouraging physical fitness, teamwork, and active daily play.",
+      "href": "/facilities#playground",
+      "iconName": "Sun"
+    },
+    {
+      "title": "Transportation",
+      "subtitle": "School Transport",
+      "description": "Organised school transport connectivity for day scholars travelling from surrounding areas.",
+      "href": "/facilities#transportation",
+      "iconName": "Bus"
+    }
+  ],
+  "whyChoosePillars": [
+    {
+      "title": "Disciplined Academic Culture",
+      "description": "Consistent classroom attention, structured study habits, and respectful teacher-student guidance across LKG to 7th Standard.",
+      "iconName": "BookOpen"
+    },
+    {
+      "title": "Dedicated Residential Care",
+      "description": "Separate boys' and girls' hostels designed to provide a steady, supportive environment away from home.",
+      "iconName": "Home"
+    },
+    {
+      "title": "Safe & Monitored Campus",
+      "description": "Campus-wide CCTV surveillance and attentive supervision prioritise student safety and parental peace of mind.",
+      "iconName": "ShieldCheck"
+    },
+    {
+      "title": "Balanced Student Growth",
+      "description": "Equal emphasis on classroom learning, outdoor play on the school playground, cultural celebrations, and personal values.",
+      "iconName": "Sprout"
+    },
+    {
+      "title": "Practical Digital Exposure",
+      "description": "Access to the school computer laboratory equips primary students with essential early technology skills.",
+      "iconName": "Monitor"
+    },
+    {
+      "title": "Rooted Institutional Values",
+      "description": "Part of the Sangameshwara Group of Educational Institutions, guided by traditional values and community trust in Shikaripura.",
+      "iconName": "Users"
+    }
+  ],
+  "pagePhotos": {
+    "homeHero": "/images/campus/school-hero.jpg",
+    "homeWelcome": "/images/campus/campus-reception.jpg",
+    "homeActivities": "",
+    "aboutCampus": "/images/campus/school-hero.jpg",
+    "academicsIntro": "/images/academics/classroom-learning.jpg",
+    "academicsPrimary": "",
+    "academicsComputerLab": "/images/facilities/computer-lab.jpg",
+    "activitiesOverview": "",
+    "activitiesEvent1": "",
+    "activitiesEvent2": "",
+    "activitiesEvent3": ""
+  },
+  "gallery": [
+    {
+      "id": "gal-campus-1",
+      "title": "Main Campus Exterior",
+      "category": "Campus",
+      "caption": "Front view of Vision Tree Residential School & College campus in Shikaripura.",
+      "altPlaceholder": "Vision Tree Residential School & College main campus exterior in Shikaripura",
+      "aspectRatio": "4/3",
+      "src": "/api/media/1796554104847-img_1780-1-d2288841.jpg"
+    },
+    {
+      "id": "gal-campus-2",
+      "title": "Campus Courtyard & Entrance",
+      "category": "Campus",
+      "caption": "Serene wall mural welcoming students and visitors at the school entrance.",
+      "altPlaceholder": "Vision Tree campus entrance and wall mural",
+      "aspectRatio": "4/3",
+      "src": "/images/gallery/campus-entrance-mural.jpg"
+    },
+    {
+      "id": "gal-classroom-1",
+      "title": "Kindergarten Learning Room",
+      "category": "Classrooms",
+      "caption": "Bright, engaging Kindergarten classroom designed for LKG and UKG learners.",
+      "altPlaceholder": "LKG and UKG classroom interior at Vision Tree Residential School & College",
+      "aspectRatio": "4/3",
+      "src": "/images/gallery/kindergarten-classroom.jpg"
+    },
+    {
+      "id": "gal-classroom-2",
+      "title": "Primary Classroom",
+      "category": "Classrooms",
+      "caption": "Primary students engaged in structured classroom learning.",
+      "altPlaceholder": "Primary classes 1st to 7th Standard classroom",
+      "aspectRatio": "4/3",
+      "src": "/images/academics/classroom-learning.jpg"
+    },
+    {
+      "id": "gal-computer-1",
+      "title": "Computer Laboratory",
+      "category": "Computer Laboratory",
+      "caption": "Dedicated computer laboratory equipped with workstations for hands-on digital learning.",
+      "altPlaceholder": "Computer laboratory workstations for student digital literacy",
+      "aspectRatio": "4/3",
+      "src": "/images/facilities/computer-lab.jpg"
+    },
+    {
+      "id": "gal-smart-class-1",
+      "title": "Smart Class",
+      "category": "Smart Class",
+      "caption": "Interactive digital display board supporting visual and technology-enabled classroom lessons.",
+      "altPlaceholder": "Smart Class interactive panel at Vision Tree Residential School & College",
+      "aspectRatio": "4/3",
+      "src": "/images/gallery/smart-class.jpg"
+    },
+    {
+      "id": "gal-playground-1",
+      "title": "School Playground",
+      "category": "Playground",
+      "caption": "[Playground caption — To be updated upon photo upload]",
+      "altPlaceholder": "Open outdoor playground at Vision Tree campus",
+      "aspectRatio": "4/3"
+    },
+    {
+      "id": "gal-events-1",
+      "title": "School Celebration Space",
+      "category": "School Events",
+      "caption": "[School event photograph caption — To be updated upon photo upload]",
+      "altPlaceholder": "School celebration gathering at Vision Tree Residential School & College",
+      "aspectRatio": "4/3"
+    },
+    {
+      "id": "gal-events-2",
+      "title": "Annual Function / Assembly",
+      "category": "School Events",
+      "caption": "Spacious central campus courtyard used for morning assemblies and school gatherings.",
+      "altPlaceholder": "Morning assembly and school event courtyard at Vision Tree Residential School & College",
+      "aspectRatio": "4/3",
+      "src": "/images/gallery/assembly-courtyard.jpg"
+    },
+    {
+      "id": "gal-activities-1",
+      "title": "Student Cultural Activity",
+      "category": "Student Activities",
+      "caption": "[Student activity caption — To be updated upon photo upload]",
+      "altPlaceholder": "Students participating in cultural and creative learning activities",
+      "aspectRatio": "4/3"
+    },
+    {
+      "id": "gal-dining-1",
+      "title": "School Dining Hall",
+      "category": "Dining Hall",
+      "caption": "Clean and spacious dining hall where students share freshly prepared meals.",
+      "altPlaceholder": "Clean and spacious dining hall for residential students",
+      "aspectRatio": "4/3",
+      "src": "/images/facilities/dining-hall.jpg"
+    },
+    {
+      "id": "gal-drinking-water-1",
+      "title": "Drinking Water Space",
+      "category": "Drinking Water",
+      "caption": "Dedicated purified drinking water station accessible to students on campus.",
+      "altPlaceholder": "Drinking water station at Vision Tree Residential School & College",
+      "aspectRatio": "4/3",
+      "src": "/images/gallery/drinking-water-space.jpg"
+    }
+  ],
+  "facilities": [
+    {
+      "id": "computer-lab",
+      "title": "Computer Laboratory",
+      "photoLabel": "Computer Laboratory Photograph Placeholder",
+      "photoSrc": "/images/facilities/computer-lab.jpg",
+      "shortDescription": "A dedicated computer laboratory introducing students to foundational digital literacy, guided computing practice, and safe technology use.",
+      "detailedDescription": "[Computer Laboratory Details — Editable: Workstation capacity, guided practical curriculum for primary students, and supervised lab sessions.]",
+      "highlights": [
+        "Hands-on digital literacy for primary classes",
+        "Supervised practical sessions",
+        "Foundational keyboard, software, and computing skills"
+      ],
+      "iconName": "Monitor"
+    },
+    {
+      "id": "dining-hall",
+      "title": "Dining Hall",
+      "photoLabel": "Dining Hall Photograph Placeholder",
+      "photoSrc": "/images/facilities/dining-hall.jpg",
+      "shortDescription": "A clean, spacious dining hall serving freshly prepared meals for residential students in an orderly, hygienic setting.",
+      "detailedDescription": "[Dining Hall Details — Editable: Meal timings, hygiene standards, seating arrangement, and weekly vegetarian/balanced menu notes.]",
+      "highlights": [
+        "Hygienic and orderly meal environment",
+        "Scheduled nutritious meals for hostel residents",
+        "Supervised dining etiquette and cleanliness"
+      ],
+      "iconName": "Utensils"
+    },
+    {
+      "id": "transportation",
+      "title": "Transportation",
+      "photoLabel": "School Transportation Photograph Placeholder",
+      "photoSrc": "/images/facilities/transportation.jpg",
+      "shortDescription": "Organised school transportation supporting day scholars travelling between Shikaripura, nearby areas, and the school campus.",
+      "detailedDescription": "[Transportation Details — Editable: Route coverage, pickup/drop timings, bus attendant information, and transport enquiry guidelines.]",
+      "highlights": [
+        "Dedicated transport service for day scholars",
+        "Structured route timings",
+        "[Route coverage details — Editable]"
+      ],
+      "iconName": "Bus"
+    },
+    {
+      "id": "playground",
+      "title": "Playground",
+      "photoLabel": "Playground Photograph Placeholder",
+      "shortDescription": "An open campus playground providing space for physical education, outdoor games, morning assembly activities, and healthy recreation.",
+      "detailedDescription": "[Playground Details — Editable: Outdoor sports facilities, supervised play timings for Kindergarten, Primary, and residential students.]",
+      "highlights": [
+        "Open-air space for physical development",
+        "Team games and outdoor recreation",
+        "Daily active break and hostel evening play"
+      ],
+      "iconName": "Sun"
+    }
+  ],
+  "hostels": [
+    {
+      "id": "boys-hostel",
+      "title": "Boys' Hostel",
+      "subtitle": "Structured Residential Wing for Boys",
+      "photoLabel": "Boys' Hostel Photograph Placeholder",
+      "introduction": "The Boys' Hostel at Vision Tree Residential School & College provides a disciplined, supportive residential environment designed to help young learners balance academic focus, rest, and camaraderie.",
+      "accommodationPlaceholder": "[Boys' Hostel Accommodation Information — Editable: Room arrangement, bedding specifications, storage, ventilation, and hygiene facilities to be updated with confirmed school details.]",
+      "dailyRoutinePlaceholder": "[Boys' Hostel Daily Routine — Editable: Morning wake-up, physical exercise, breakfast, school hours, evening study hours, recreation time, dinner, and lights-out schedule.]",
+      "supervisionPlaceholder": "[Boys' Hostel Supervision — Editable: Dedicated warden supervision, residential care staff, attendance checks, and parent communication guidelines.]"
+    },
+    {
+      "id": "girls-hostel",
+      "title": "Girls' Hostel",
+      "subtitle": "Dedicated Residential Wing for Girls",
+      "photoLabel": "Girls' Hostel Photograph Placeholder",
+      "introduction": "The Girls' Hostel offers a safe, welcoming, and well-monitored residential wing where students enjoy attentive pastoral care, comfortable living spaces, and guided daily study routines.",
+      "accommodationPlaceholder": "[Girls' Hostel Accommodation Information — Editable: Dormitory/room layout, sanitation, clean drinking water, study spaces, and comfort facilities to be updated with confirmed school details.]",
+      "dailyRoutinePlaceholder": "[Girls' Hostel Daily Routine — Editable: Structured morning routine, nutritious meals in the dining hall, supervised evening study sessions, play hours, and restful sleep timings.]",
+      "supervisionPlaceholder": "[Girls' Hostel Supervision — Editable: Female warden care, round-the-clock residential monitoring, visitor verification protocols, and parent updates.]"
+    }
+  ],
+  "founders": [
+    {
+      "id": "founder-1",
+      "name": "[Founder's Name]",
+      "designation": "[Founder's Designation — e.g., Founder / Chairman, Sangameshwara Group of Educational Institutions]",
+      "qualifications": "[Founder's Educational Qualifications]",
+      "background": "[Founder's Professional Background — Editable biography detailing experience in education, community leadership, and institutional service.]",
+      "message": "[Founder's Message — Editable personal message to parents, students, and well-wishers on the vision of Vision Tree Residential School & College.]",
+      "photoLabel": "Founder's Photograph Placeholder"
+    },
+    {
+      "id": "founder-2",
+      "name": "[Co-Founder / Trustee Name]",
+      "designation": "[Designation — Editable or remove entry if single founder]",
+      "qualifications": "[Educational Qualifications]",
+      "background": "[Professional Background — Editable institutional leadership and educational background.]",
+      "message": "[Message — Editable reflection on student discipline, residential care, and foundational learning.]",
+      "photoLabel": "Co-Founder's Photograph Placeholder"
+    }
+  ],
+  "principal": {
+    "id": "principal",
+    "name": "[Principal's Name]",
+    "designation": "Principal, Vision Tree Residential School & College",
+    "qualification": "[Principal's Educational Qualifications]",
+    "responsibility": "Academic Leadership & Campus Administration",
+    "biography": "[Principal's Biography — Editable summary of academic career, leadership experience, and commitment to student welfare.]",
+    "message": "[Principal's Message — Editable welcome address to students and parents outlining academic discipline, caring mentorship, and collaboration between home and school.]",
+    "photoLabel": "Principal's Photograph Placeholder"
+  },
+  "teachingFaculty": [
+    {
+      "id": "faculty-1",
+      "name": "Shree Lakshmi S.",
+      "designation": "KG Helpers",
+      "qualification": "PUC",
+      "responsibility": "KG Helpers",
+      "biography": "",
+      "photoLabel": "Shree Lakshmi S.",
+      "photoSrc": "/images/team/faculty-01.jpg"
+    },
+    {
+      "id": "faculty-2",
+      "name": "Jagadeesh",
+      "designation": "Physical Instructor",
+      "qualification": "B.P.Ed.",
+      "responsibility": "Physical Instructor",
+      "biography": "",
+      "photoLabel": "Jagadeesh",
+      "photoSrc": "/images/team/faculty-02.jpg"
+    },
+    {
+      "id": "faculty-3",
+      "name": "Shama Taj S.",
+      "designation": "Kindergarten Educator — UKG",
+      "qualification": "DIP Montessori",
+      "responsibility": "All Subjects – UKG",
+      "biography": "",
+      "photoLabel": "Shama Taj S.",
+      "photoSrc": "/images/team/faculty-03.jpg"
+    },
+    {
+      "id": "faculty-4",
+      "name": "Abhishek R.N.",
+      "designation": "Mathematics Teacher",
+      "qualification": "M.Sc., B.Ed.",
+      "responsibility": "Mathematics",
+      "biography": "",
+      "photoLabel": "Abhishek R.N.",
+      "photoSrc": "/images/team/faculty-04.jpg"
+    },
+    {
+      "id": "faculty-5",
+      "name": "Kavitha V.M.",
+      "designation": "Kindergarten Educator — LKG",
+      "qualification": "B.A., NTC",
+      "responsibility": "All Subjects – LKG",
+      "biography": "",
+      "photoLabel": "Kavitha V.M.",
+      "photoSrc": "/images/team/faculty-05.jpg"
+    },
+    {
+      "id": "faculty-6",
+      "name": "Chaithra M.",
+      "designation": "Pre-KG Educator",
+      "qualification": "NTT, PTT",
+      "responsibility": "Pre-KG",
+      "biography": "",
+      "photoLabel": "Chaithra M.",
+      "photoSrc": "/images/team/faculty-06.jpg"
+    },
+    {
+      "id": "faculty-7",
+      "name": "Prema K.J.",
+      "designation": "Kindergarten Educator — LKG Achievers",
+      "qualification": "D.Ed., B.A.",
+      "responsibility": "All Subjects – LKG Achievers",
+      "biography": "",
+      "photoLabel": "Prema K.J.",
+      "photoSrc": "/images/team/faculty-07.jpg"
+    },
+    {
+      "id": "faculty-8",
+      "name": "Muktha",
+      "designation": "Mathematics & Chemistry Teacher",
+      "qualification": "M.Sc. (Physics), B.Ed.",
+      "responsibility": "6th Maths & Chemistry, 7th Maths",
+      "biography": "",
+      "photoLabel": "Muktha",
+      "photoSrc": "/images/team/faculty-08.jpg"
+    },
+    {
+      "id": "faculty-9",
+      "name": "Deepa K.B.",
+      "designation": "Kannada & Hindi Teacher",
+      "qualification": "B.A., D.Ed.",
+      "responsibility": "Kannada, Hindi",
+      "biography": "",
+      "photoLabel": "Deepa K.B.",
+      "photoSrc": "/images/team/faculty-09.jpg"
+    },
+    {
+      "id": "faculty-10",
+      "name": "Sunitha C.P.",
+      "designation": "Mathematics & Science Teacher",
+      "qualification": "M.Sc., B.Ed. (Mathematics)",
+      "responsibility": "Mathematics, Science",
+      "biography": "",
+      "photoLabel": "Sunitha C.P.",
+      "photoSrc": "/images/team/faculty-10.jpg"
+    },
+    {
+      "id": "faculty-11",
+      "name": "Nagarathna B.",
+      "designation": "Social Studies & Kannada Teacher",
+      "qualification": "D.Ed., M.A. (Kannada)",
+      "responsibility": "Social Studies and Kannada",
+      "biography": "",
+      "photoLabel": "Nagarathna B.",
+      "photoSrc": "/images/team/faculty-11.jpg"
+    },
+    {
+      "id": "faculty-12",
+      "name": "Ashwini",
+      "designation": "English Teacher",
+      "qualification": "B.A., B.Ed. (English)",
+      "responsibility": "English",
+      "biography": "",
+      "photoLabel": "Ashwini",
+      "photoSrc": "/images/team/faculty-12.jpg"
+    },
+    {
+      "id": "faculty-13",
+      "name": "Manjula",
+      "designation": "Kannada & Hindi Teacher",
+      "qualification": "B.A., B.Ed. (Kannada, History)",
+      "responsibility": "Kannada, Hindi",
+      "biography": "",
+      "photoLabel": "Manjula",
+      "photoSrc": "/images/team/faculty-13.jpg"
+    },
+    {
+      "id": "faculty-14",
+      "name": "Kannika S.S.",
+      "designation": "Kannada Teacher",
+      "qualification": "B.A., B.Ed.",
+      "responsibility": "Kannada",
+      "biography": "",
+      "photoLabel": "Kannika S.S.",
+      "photoSrc": "/images/team/faculty-14.jpg"
+    },
+    {
+      "id": "faculty-15",
+      "name": "Anjali A.D.",
+      "designation": "EVS, Science & Physics Teacher",
+      "qualification": "B.Sc., M.Sc. (Physics)",
+      "responsibility": "EVS, Science, Physics",
+      "biography": "",
+      "photoLabel": "Anjali A.D.",
+      "photoSrc": "/images/team/faculty-15.jpg"
+    },
+    {
+      "id": "faculty-16",
+      "name": "",
+      "designation": "Teaching Faculty",
+      "qualification": "",
+      "responsibility": "",
+      "biography": "",
+      "photoLabel": "Teaching Faculty",
+      "photoSrc": "/images/team/faculty-16.jpg"
+    },
+    {
+      "id": "faculty-17",
+      "name": "Shafika",
+      "designation": "EVS, Maths & Science Teacher",
+      "qualification": "B.Sc., B.Ed.",
+      "responsibility": "EVS, Maths, Science",
+      "biography": "",
+      "photoLabel": "Shafika",
+      "photoSrc": "/images/team/faculty-17.jpg"
+    },
+    {
+      "id": "faculty-18",
+      "name": "",
+      "designation": "Teaching Faculty",
+      "qualification": "",
+      "responsibility": "",
+      "biography": "",
+      "photoLabel": "Teaching Faculty",
+      "photoSrc": "/images/team/faculty-18.jpg"
+    }
+  ],
+  "managementTeam": [
+    {
+      "id": "mgmt-1",
+      "name": "[Administrator / Hostel Superintendent Name]",
+      "designation": "[Campus & Residential Administration]",
+      "qualification": "[Qualification]",
+      "responsibility": "Hostel Welfare, Transport & Daily Operations",
+      "biography": "[Short Biography — Editable management and residential care background.]",
+      "photoLabel": "Management Photograph Placeholder"
+    },
+    {
+      "id": "mgmt-2",
+      "name": "[Admissions & Office Coordinator Name]",
+      "designation": "[Admissions & Parent Relations]",
+      "qualification": "[Qualification]",
+      "responsibility": "Admissions Guidance & Office Coordination",
+      "biography": "[Short Biography — Editable administrative profile.]",
+      "photoLabel": "Management Photograph Placeholder"
+    }
+  ],
+  "activityAreas": [
+    {
+      "id": "cultural-activities",
+      "title": "Cultural Activities",
+      "subtitle": "Expression, Heritage & Confidence",
+      "description": "Students participate in age-appropriate music, storytelling, recitation, drawing, and cultural expression sessions that nurture confidence and respect for traditions.",
+      "highlights": [
+        "[Cultural Activity Programme Details — Editable]",
+        "Morning assembly prayers, thoughts, and recitation",
+        "Creative art, craft, and stage confidence activities"
+      ],
+      "photoLabel": "Cultural Activities Photograph Placeholder"
+    },
+    {
+      "id": "school-celebrations",
+      "title": "School Celebrations",
+      "subtitle": "National Days & Community Gatherings",
+      "description": "Important national days, cultural observances, and institutional milestones are celebrated together on campus to instil unity, gratitude, and civic pride.",
+      "highlights": [
+        "[Celebration Calendar — Editable by School Administration]",
+        "National festival observances and flag-hoisting ceremonies",
+        "Community and parent-inclusive campus gatherings"
+      ],
+      "photoLabel": "School Celebrations Photograph Placeholder"
+    },
+    {
+      "id": "academic-activities",
+      "title": "Academic Activities",
+      "subtitle": "Curiosity Beyond Textbooks",
+      "description": "Co-curricular academic engagements encourage active participation, clear articulation, and practical curiosity across Kindergarten and Primary classes.",
+      "highlights": [
+        "[Academic Activity Details — Editable]",
+        "Reading sessions, quizzes, and handwriting practice",
+        "Guided Computer Laboratory exercises and displays"
+      ],
+      "photoLabel": "Academic Activities Photograph Placeholder"
+    },
+    {
+      "id": "sports-outdoor",
+      "title": "Sports & Outdoor Activities",
+      "subtitle": "Fitness, Discipline & Teamwork",
+      "description": "Regular outdoor time on the school playground encourages physical stamina, coordination, fair play, and healthy habits for both day scholars and hostel residents.",
+      "highlights": [
+        "[Outdoor Sports Schedule — Editable]",
+        "Morning physical exercise and group games",
+        "Playground team activities and friendly matches"
+      ],
+      "photoLabel": "Sports & Playground Activities Placeholder"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-placeholder-1",
+      "title": "[School Event Title Placeholder 1]",
+      "category": "Celebration",
+      "datePlaceholder": "[Event Date / Academic Term]",
+      "summary": "[Editable Event Description — Add verified details of an annual celebration, national day observance, or school gathering here.]",
+      "photoLabel": "School Event Photograph Placeholder 1"
+    },
+    {
+      "id": "event-placeholder-2",
+      "title": "[Cultural Event Title Placeholder 2]",
+      "category": "Cultural",
+      "datePlaceholder": "[Event Date / Academic Term]",
+      "summary": "[Editable Event Description — Add verified details of student cultural performances, art showcases, or assembly programmes here.]",
+      "photoLabel": "School Event Photograph Placeholder 2"
+    },
+    {
+      "id": "event-placeholder-3",
+      "title": "[Academic Showcase Placeholder 3]",
+      "category": "Academic",
+      "datePlaceholder": "[Event Date / Academic Term]",
+      "summary": "[Editable Event Description — Add verified details of classroom exhibitions, reading days, or academic activities here.]",
+      "photoLabel": "School Event Photograph Placeholder 3"
+    },
+    {
+      "id": "event-placeholder-4",
+      "title": "[Outdoor Sports Event Placeholder 4]",
+      "category": "Sports & Outdoor",
+      "datePlaceholder": "[Event Date / Academic Term]",
+      "summary": "[Editable Event Description — Add verified details of annual sports activities or playground events here.]",
+      "photoLabel": "School Event Photograph Placeholder 4"
+    }
+  ],
+  "academicsMeta": {
+    "affiliationNote": "[Curriculum & Affiliation Details — Editable once verified by the school administration]",
+    "introduction": "At Vision Tree Residential School & College, our current academic structure covers early childhood education (LKG and UKG) and primary education (1st Standard to 7th Standard). Every stage focuses on clarity of fundamentals, steady study habits, and attentive guidance.",
+    "kindergartenOverview": "Our Kindergarten wing (LKG and UKG) offers a warm, structured transition from home to school. Young learners build foundational language readiness, number awareness, fine motor skills, social habits, and joyful curiosity through guided activities.",
+    "primaryOverview": "Our Primary section (1st Standard through 7th Standard) builds strong academic roots across core subjects, reading comprehension, mathematical thinking, and disciplined study routines tailored for both day scholars and residential students.",
+    "teachingMethodology": [
+      {
+        "title": "Concept-First Classroom Instruction",
+        "description": "[Editable Methodology Detail — Focus on clear explanation, regular revision, and individual attention in foundational concepts.]"
+      },
+      {
+        "title": "Structured Practice & Reading Habits",
+        "description": "[Editable Methodology Detail — Guided classwork, supervised homework hours, and steady reading and writing practice.]"
+      },
+      {
+        "title": "Continuous Observation & Parent Updates",
+        "description": "[Editable Methodology Detail — Regular teacher assessments and constructive communication with parents regarding student progress.]"
+      },
+      {
+        "title": "Integrated Computer & Activity Learning",
+        "description": "[Editable Methodology Detail — Practical digital familiarity in the Computer Laboratory alongside classroom activities.]"
+      }
+    ],
+    "learningEnvironment": "Classrooms are arranged to support calm focus, respectful participation, and structured daily learning. Combined with supervised study routines for hostel residents and safe campus facilities, students experience a consistent rhythm between instruction and reflection.",
+    "academicActivities": [
+      "Guided reading, storytelling, and recitation sessions",
+      "Foundational arithmetic and mental maths practice",
+      "Hands-on digital literacy in the Computer Laboratory",
+      "Handwriting, notebook presentation, and creative expression",
+      "Group discussions, quizzes, and classroom project showcases"
+    ]
+  },
+  "classes": [
+    {
+      "id": "lkg",
+      "grade": "LKG (Lower Kindergarten)",
+      "stage": "Kindergarten",
+      "ageOrFocusPlaceholder": "[Recommended Age & Entry Criteria — Editable]",
+      "subjectsPlaceholder": "[Early Literacy, Pre-Numeracy, Rhymes, Motor Skills & Environmental Awareness — Editable]",
+      "learningGoals": "Gentle introduction to classroom routines, letter and sound recognition, basic counting, and social interaction."
+    },
+    {
+      "id": "ukg",
+      "grade": "UKG (Upper Kindergarten)",
+      "stage": "Kindergarten",
+      "ageOrFocusPlaceholder": "[Recommended Age & Entry Criteria — Editable]",
+      "subjectsPlaceholder": "[Phonics & Reading Readiness, Early Mathematics, Picture Composition & Habits — Editable]",
+      "learningGoals": "Strengthening reading readiness, early writing formation, simple number operations, and confidence for 1st Standard."
+    },
+    {
+      "id": "std-1",
+      "grade": "1st Standard",
+      "stage": "Primary",
+      "ageOrFocusPlaceholder": "[Curriculum Details — Editable]",
+      "subjectsPlaceholder": "[Languages, Mathematics, Environmental Studies, Computer Basics — Editable]",
+      "learningGoals": "Building sentence construction, foundational arithmetic, curiosity about the surroundings, and neat study habits."
+    },
+    {
+      "id": "std-2",
+      "grade": "2nd Standard",
+      "stage": "Primary",
+      "ageOrFocusPlaceholder": "[Curriculum Details — Editable]",
+      "subjectsPlaceholder": "[Languages, Mathematics, Environmental Studies, Computer Basics — Editable]",
+      "learningGoals": "Expanding reading fluency, comprehension, addition/subtraction mastery, and structured classroom participation."
+    },
+    {
+      "id": "std-3",
+      "grade": "3rd Standard",
+      "stage": "Primary",
+      "ageOrFocusPlaceholder": "[Curriculum Details — Editable]",
+      "subjectsPlaceholder": "[Languages, Mathematics, Science / EVS, Social Awareness, Computer Lab — Editable]",
+      "learningGoals": "Transitioning into multi-step problem solving, guided paragraph writing, and foundational observation skills."
+    },
+    {
+      "id": "std-4",
+      "grade": "4th Standard",
+      "stage": "Primary",
+      "ageOrFocusPlaceholder": "[Curriculum Details — Editable]",
+      "subjectsPlaceholder": "[Languages, Mathematics, Science, Social Studies, Computer Lab — Editable]",
+      "learningGoals": "Deepening analytical reading, multiplication/division fluency, structured written expression, and teamwork."
+    },
+    {
+      "id": "std-5",
+      "grade": "5th Standard",
+      "stage": "Primary",
+      "ageOrFocusPlaceholder": "[Curriculum Details — Editable]",
+      "subjectsPlaceholder": "[Languages, Mathematics, Science, Social Studies, Computer Lab — Editable]",
+      "learningGoals": "Consolidating upper-primary core concepts, independent revision habits, and confident presentation."
+    },
+    {
+      "id": "std-6",
+      "grade": "6th Standard",
+      "stage": "Primary",
+      "ageOrFocusPlaceholder": "[Curriculum Details — Editable]",
+      "subjectsPlaceholder": "[Languages, Mathematics, General Science, Social Science, Computer Lab — Editable]",
+      "learningGoals": "Introducing deeper subject structure, logical reasoning, organised note-making, and disciplined academic preparation."
+    },
+    {
+      "id": "std-7",
+      "grade": "7th Standard",
+      "stage": "Primary",
+      "ageOrFocusPlaceholder": "[Curriculum Details — Editable]",
+      "subjectsPlaceholder": "[Languages, Mathematics, General Science, Social Science, Computer Lab — Editable]",
+      "learningGoals": "Preparing confident, well-rounded senior primary learners with strong conceptual mastery and personal responsibility."
+    }
+  ],
+  "admissions": {
+    "introduction": "Admissions are open for enquiry at Vision Tree Residential School & College for Kindergarten (LKG and UKG) and Primary classes (1st Standard to 7th Standard), offering both day scholar and residential hostel options.",
+    "processSteps": [
+      {
+        "step": "01",
+        "title": "Submit Admission Enquiry",
+        "description": "Complete the enquiry form on this page or visit the school office in Shikaripura to express interest for LKG through 7th Standard."
+      },
+      {
+        "step": "02",
+        "title": "Campus Visit & Counselling",
+        "description": "[Editable Step — Parents and students meet the admissions coordinator to tour classrooms, hostels, and campus facilities.]"
+      },
+      {
+        "step": "03",
+        "title": "Document Verification",
+        "description": "[Editable Step — Submit the application form along with required birth, transfer, and identity records.]"
+      },
+      {
+        "step": "04",
+        "title": "Admission Confirmation",
+        "description": "[Editable Step — Complete admission formalities and hostel registration (if opting for residential care).]"
+      }
+    ],
+    "eligibilityPlaceholder": [
+      "[Age Criteria for LKG & UKG — To be updated as per official state / school admission guidelines]",
+      "[Entry Eligibility for 1st to 7th Standard — Satisfactory completion of previous grade and Transfer Certificate where applicable]",
+      "[Residential Hostel Eligibility — Available for both boys and girls; specific class eligibility to be confirmed by the office]"
+    ],
+    "requiredDocumentsPlaceholder": [
+      "[Birth Certificate copy — Editable]",
+      "[Transfer Certificate (TC) from previous school (for 2nd Standard onwards) — Editable]",
+      "[Previous Academic Progress Report — Editable]",
+      "[Student & Parent Passport-size Photographs — Editable]",
+      "[Student / Parent Identity & Address Proof (e.g., Aadhaar copy) — Editable]"
+    ],
+    "feeInfoPlaceholder": "[Admission Fee Details — Tuition fee, hostel fee, and transportation charges are provided directly by the school office upon enquiry. No unverified fee figures are published here.]",
+    "faqs": [
+      {
+        "question": "Which classes are currently open for admission?",
+        "answer": "Vision Tree Residential School & College currently offers Kindergarten (LKG and UKG) and Primary education from 1st Standard to 7th Standard."
+      },
+      {
+        "question": "Are hostel facilities available for both boys and girls?",
+        "answer": "Yes. The campus has separate Boys' Hostel and Girls' Hostel wings with structured routines and supervision."
+      },
+      {
+        "question": "Can parents visit the campus before completing admission?",
+        "answer": "Yes. Parents are encouraged to visit the campus in Shikaripura, Karnataka – 577427 to inspect classrooms, hostel facilities, dining hall, and the playground."
+      },
+      {
+        "question": "Is school transportation available for day scholars?",
+        "answer": "Yes, school transportation is available. Specific pickup points and route schedules can be confirmed with the school office."
+      },
+      {
+        "question": "How can we obtain the official fee structure and admission dates?",
+        "answer": "[Fee & Schedule FAQ — Editable: Please submit the admission enquiry form below or contact the school office directly once official contact numbers are published.]"
+      }
+    ]
+  }
+}

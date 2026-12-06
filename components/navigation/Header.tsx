@@ -4,14 +4,16 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { MapPin, Menu, X } from "lucide-react";
-import { navigationLinks, schoolInfo } from "@/data/school";
+import { navigationLinks, schoolInfo as defaultSchoolInfo } from "@/data/school";
+import type { SiteContent } from "@/lib/cms";
 import { SchoolLogo } from "@/components/layout/SchoolLogo";
 
 interface HeaderProps {
   logoPath: string | null;
+  school?: SiteContent["school"];
 }
 
-export function Header({ logoPath }: HeaderProps) {
+export function Header({ logoPath, school = defaultSchoolInfo }: HeaderProps) {
   const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -40,16 +42,16 @@ export function Header({ logoPath }: HeaderProps) {
       <div className="border-b border-white/10 bg-forest-teal-dark text-xs text-warm-ivory/85">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-1.5 sm:px-6 lg:px-8">
           <p className="truncate font-medium tracking-wide">
-            {schoolInfo.groupName}
+            {school.groupName}
           </p>
           <a
-            href={schoolInfo.googleMapsUrl}
+            href={school.googleMapsUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="hidden items-center gap-1.5 text-warm-ivory/85 transition-colors hover:text-academic-gold-light sm:inline-flex"
           >
             <MapPin className="h-3.5 w-3.5 text-academic-gold" aria-hidden="true" />
-            <span>{schoolInfo.locationShort}</span>
+            <span>{school.locationShort}</span>
           </a>
         </div>
       </div>

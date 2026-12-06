@@ -1,11 +1,6 @@
 import type { Metadata } from "next";
 import { Quote } from "lucide-react";
-import {
-  managementTeam,
-  principalProfile,
-  teachingFaculty,
-} from "@/data/faculty";
-import { schoolInfo } from "@/data/school";
+import { getSiteContent } from "@/lib/cms";
 import { PageBanner } from "@/components/sections/PageBanner";
 import { SectionHeading } from "@/components/sections/SectionHeading";
 import { ImagePlaceholder } from "@/components/placeholders/ImagePlaceholder";
@@ -18,7 +13,14 @@ export const metadata: Metadata = {
     "Meet the Principal, Teaching Faculty, and Management Team of Vision Tree Residential School & College, Shikaripura.",
 };
 
-export default function TeamPage() {
+export default async function TeamPage() {
+  const {
+    school: schoolInfo,
+    principal: principalProfile,
+    teachingFaculty,
+    managementTeam,
+  } = await getSiteContent();
+
   return (
     <>
       <PageBanner

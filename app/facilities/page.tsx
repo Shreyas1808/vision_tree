@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Clock, Home, ShieldCheck } from "lucide-react";
-import { campusFacilities, hostelFacilities } from "@/data/facilities";
+import { getSiteContent } from "@/lib/cms";
 import { PageBanner } from "@/components/sections/PageBanner";
 import { SectionHeading } from "@/components/sections/SectionHeading";
 import { ImagePlaceholder } from "@/components/placeholders/ImagePlaceholder";
@@ -10,10 +10,13 @@ import { AdmissionCTA } from "@/components/sections/AdmissionCTA";
 export const metadata: Metadata = {
   title: "Facilities",
   description:
-    "Explore Boys' Hostel, Girls' Hostel, Computer Laboratory, Playground, Transportation, CCTV Surveillance, and Dining Hall at Vision Tree Residential School & College.",
+    "Explore Boys' Hostel, Girls' Hostel, Computer Laboratory, Dining Hall, Transportation, and Playground at Vision Tree Residential School & College.",
 };
 
-export default function FacilitiesPage() {
+export default async function FacilitiesPage() {
+  const { facilities: campusFacilities, hostels: hostelFacilities } =
+    await getSiteContent();
+
   return (
     <>
       <PageBanner
@@ -49,6 +52,8 @@ export default function FacilitiesPage() {
                 >
                   <div className="lg:col-span-5">
                     <ImagePlaceholder
+                      src={hostel.photoSrc || undefined}
+                      alt={hostel.title}
                       label={hostel.photoLabel}
                       aspectRatio="4/3"
                       variant="facility"

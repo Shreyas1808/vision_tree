@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { BookHeart, Compass, Shield, Sparkles } from "lucide-react";
-import { schoolInfo, visionMissionValues } from "@/data/school";
-import { foundersData } from "@/data/founders";
+import { getSiteContent } from "@/lib/cms";
 import { PageBanner } from "@/components/sections/PageBanner";
 import { SectionHeading } from "@/components/sections/SectionHeading";
 import { ImagePlaceholder } from "@/components/placeholders/ImagePlaceholder";
@@ -14,7 +13,14 @@ export const metadata: Metadata = {
     "Learn about Vision Tree Residential School & College, part of Sangameshwara Group of Educational Institutions in Shikaripura, Karnataka — our story, founders, vision, mission, and core values.",
 };
 
-export default function AboutPage() {
+export default async function AboutPage() {
+  const {
+    school: schoolInfo,
+    visionMissionValues,
+    founders: foundersData,
+    pagePhotos,
+  } = await getSiteContent();
+
   return (
     <>
       <PageBanner
@@ -65,10 +71,11 @@ export default function AboutPage() {
 
           <div className="lg:col-span-6">
             <ImagePlaceholder
-              label="School Campus & Heritage Photograph Placeholder"
+              src={pagePhotos.aboutCampus || undefined}
+              alt="Vision Tree Residential School & College campus in Shikaripura"
+              label="Vision Tree Residential School & College Campus"
               aspectRatio="4/3"
               variant="campus"
-              note="Reserved space for institutional campus photograph"
             />
           </div>
         </div>

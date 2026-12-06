@@ -5,6 +5,7 @@ export interface ActivityArea {
   description: string;
   highlights: string[];
   photoLabel: string;
+  photoSrc?: string;
 }
 
 export interface SchoolEventCard {

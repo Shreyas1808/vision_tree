@@ -5,9 +5,17 @@ import Link from "next/link";
 import { MessageCircle, X } from "lucide-react";
 import { schoolInfo } from "@/data/school";
 
-export function WhatsAppFloat() {
+interface WhatsAppFloatProps {
+  whatsappDigits?: string;
+}
+
+export function WhatsAppFloat({
+  whatsappDigits: configuredDigits,
+}: WhatsAppFloatProps) {
   const [infoOpen, setInfoOpen] = useState(false);
-  const whatsappDigits = schoolInfo.contact.whatsappDigits.replace(/\D/g, "");
+  const whatsappDigits = (
+    configuredDigits ?? schoolInfo.contact.whatsappDigits
+  ).replace(/\D/g, "");
 
   if (whatsappDigits) {
     const waUrl = `https://wa.me/${whatsappDigits}?text=${encodeURIComponent(

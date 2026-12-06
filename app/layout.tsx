@@ -5,6 +5,7 @@ import { Header } from "@/components/navigation/Header";
 import { Footer } from "@/components/footer/Footer";
 import { WhatsAppFloat } from "@/components/layout/WhatsAppFloat";
 import { getOfficialLogoPath } from "@/lib/logo";
+import { getSiteContent } from "@/lib/cms";
 import { schoolInfo } from "@/data/school";
 
 const playfair = Playfair_Display({
@@ -46,20 +47,21 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   const logoPath = getOfficialLogoPath();
+  const { school } = await getSiteContent();
 
   const schoolSchema = {
     "@context": "https://schema.org",
     "@type": "School",
-    name: schoolInfo.name,
+    name: school.name,
     parentOrganization: {
       "@type": "EducationalOrganization",
-      name: schoolInfo.groupName,
+      name: school.groupName,
     },
     address: {
       "@type": "PostalAddress",
@@ -68,7 +70,7 @@ export default function RootLayout({
       postalCode: "577427",
       addressCountry: "IN",
     },
-    hasMap: schoolInfo.googleMapsUrl,
+    hasMap: school.googleMapsUrl,
   };
 
   return (
@@ -84,12 +86,12 @@ export default function RootLayout({
         >
           Skip to main content
         </a>
-        <Header logoPath={logoPath} />
+        <Header logoPath={logoPath} school={school} />
         <main id="main-content" className="flex-1">
           {children}
         </main>
-        <Footer logoPath={logoPath} />
-        <WhatsAppFloat />
+        <Footer logoPath={logoPath} school={school} />
+        <WhatsAppFloat whatsappDigits={school.contact.whatsappDigits} />
       </body>
     </html>
   );

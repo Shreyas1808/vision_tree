@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
-import { activityAreas, editableEventCards } from "@/data/events";
+import { getSiteContent } from "@/lib/cms";
 import { PageBanner } from "@/components/sections/PageBanner";
 import { SectionHeading } from "@/components/sections/SectionHeading";
 import { ImagePlaceholder } from "@/components/placeholders/ImagePlaceholder";
@@ -14,7 +14,13 @@ export const metadata: Metadata = {
     "Cultural activities, school celebrations, academic enrichment, and outdoor playground activities at Vision Tree Residential School & College, Shikaripura.",
 };
 
-export default function ActivitiesPage() {
+export default async function ActivitiesPage() {
+  const {
+    activityAreas,
+    events: editableEventCards,
+    pagePhotos,
+  } = await getSiteContent();
+
   return (
     <>
       <PageBanner
@@ -49,6 +55,8 @@ export default function ActivitiesPage() {
             </div>
             <div className="lg:col-span-5">
               <ImagePlaceholder
+                src={pagePhotos.activitiesOverview || undefined}
+                alt="Student activities at Vision Tree Residential School & College"
                 label="Student Activities Overview Placeholder"
                 aspectRatio="4/3"
                 variant="gallery"
@@ -81,6 +89,8 @@ export default function ActivitiesPage() {
                 >
                   <div className="lg:col-span-5">
                     <ImagePlaceholder
+                      src={area.photoSrc || undefined}
+                      alt={area.title}
                       label={area.photoLabel}
                       aspectRatio="4/3"
                       variant="gallery"
@@ -156,16 +166,22 @@ export default function ActivitiesPage() {
 
           <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             <ImagePlaceholder
+              src={pagePhotos.activitiesEvent1 || undefined}
+              alt="School event gallery 1"
               label="Event Gallery Placeholder 1"
               aspectRatio="4/3"
               variant="gallery"
             />
             <ImagePlaceholder
+              src={pagePhotos.activitiesEvent2 || undefined}
+              alt="School event gallery 2"
               label="Event Gallery Placeholder 2"
               aspectRatio="4/3"
               variant="gallery"
             />
             <ImagePlaceholder
+              src={pagePhotos.activitiesEvent3 || undefined}
+              alt="School event gallery 3"
               label="Event Gallery Placeholder 3"
               aspectRatio="4/3"
               variant="gallery"

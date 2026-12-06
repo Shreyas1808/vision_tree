@@ -19,27 +19,41 @@ export function TeamProfileCard({ member }: TeamProfileCardProps) {
         />
       </div>
       <div className="flex flex-1 flex-col p-6">
-        <h3 className="font-heading text-lg font-bold text-forest-teal">
-          {member.name}
-        </h3>
-        <p className="mt-0.5 text-xs font-semibold tracking-wide text-leaf-green-dark uppercase">
-          {member.designation}
-        </p>
+        {member.name && (
+          <h3 className="font-heading text-lg font-bold text-forest-teal">
+            {member.name}
+          </h3>
+        )}
+        {member.designation && (
+          <p className="mt-0.5 text-xs font-semibold tracking-wide text-leaf-green-dark uppercase">
+            {member.designation}
+          </p>
+        )}
 
-        <dl className="mt-4 space-y-2 border-t border-warm-ivory-deep pt-4 text-xs">
-          <div>
-            <dt className="font-bold text-tree-bark">Qualification</dt>
-            <dd className="text-ink-muted">{member.qualification}</dd>
-          </div>
-          <div>
-            <dt className="font-bold text-tree-bark">Responsibility</dt>
-            <dd className="text-ink-muted">{member.responsibility}</dd>
-          </div>
-        </dl>
+        {(member.qualification || member.responsibility) && (
+          <dl className="mt-4 space-y-2 border-t border-warm-ivory-deep pt-4 text-xs">
+            {member.qualification && (
+              <div>
+                <dt className="font-bold text-tree-bark">Qualification</dt>
+                <dd className="text-ink-muted">{member.qualification}</dd>
+              </div>
+            )}
+            {member.responsibility && (
+              <div>
+                <dt className="font-bold text-tree-bark">
+                  Subject / Responsibility
+                </dt>
+                <dd className="text-ink-muted">{member.responsibility}</dd>
+              </div>
+            )}
+          </dl>
+        )}
 
-        <p className="mt-4 text-sm leading-relaxed text-ink-muted">
-          {member.biography}
-        </p>
+        {member.biography && (
+          <p className="mt-4 text-sm leading-relaxed text-ink-muted">
+            {member.biography}
+          </p>
+        )}
       </div>
     </article>
   );

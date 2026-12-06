@@ -8,7 +8,7 @@ import {
   Navigation,
   Phone,
 } from "lucide-react";
-import { schoolInfo } from "@/data/school";
+import { getSiteContent } from "@/lib/cms";
 import { PageBanner } from "@/components/sections/PageBanner";
 import { SectionHeading } from "@/components/sections/SectionHeading";
 import { ContactEnquiryForm } from "@/components/forms/ContactEnquiryForm";
@@ -19,7 +19,8 @@ export const metadata: Metadata = {
     "Contact Vision Tree Residential School & College in Shikaripura, Karnataka – 577427, India. View address, map directions, and send a message.",
 };
 
-export default function ContactPage() {
+export default async function ContactPage() {
+  const { school: schoolInfo } = await getSiteContent();
   const mapEmbedUrl = `https://www.google.com/maps?q=${encodeURIComponent(
     schoolInfo.googleMapsEmbedQuery
   )}&output=embed`;

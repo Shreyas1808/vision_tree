@@ -3,6 +3,7 @@ export interface HostelInfo {
   title: string;
   subtitle: string;
   photoLabel: string;
+  photoSrc?: string;
   introduction: string;
   accommodationPlaceholder: string;
   dailyRoutinePlaceholder: string;
@@ -13,6 +14,7 @@ export interface CampusFacility {
   id: string;
   title: string;
   photoLabel: string;
+  photoSrc?: string;
   shortDescription: string;
   detailedDescription: string;
   highlights: string[];
@@ -55,6 +57,7 @@ export const campusFacilities: CampusFacility[] = [
     id: "computer-lab",
     title: "Computer Laboratory",
     photoLabel: "Computer Laboratory Photograph Placeholder",
+    photoSrc: "/images/facilities/computer-lab.jpg",
     shortDescription:
       "A dedicated computer laboratory introducing students to foundational digital literacy, guided computing practice, and safe technology use.",
     detailedDescription:
@@ -65,6 +68,38 @@ export const campusFacilities: CampusFacility[] = [
       "Foundational keyboard, software, and computing skills",
     ],
     iconName: "Monitor",
+  },
+  {
+    id: "dining-hall",
+    title: "Dining Hall",
+    photoLabel: "Dining Hall Photograph Placeholder",
+    photoSrc: "/images/facilities/dining-hall.jpg",
+    shortDescription:
+      "A clean, spacious dining hall serving freshly prepared meals for residential students in an orderly, hygienic setting.",
+    detailedDescription:
+      "[Dining Hall Details — Editable: Meal timings, hygiene standards, seating arrangement, and weekly vegetarian/balanced menu notes.]",
+    highlights: [
+      "Hygienic and orderly meal environment",
+      "Scheduled nutritious meals for hostel residents",
+      "Supervised dining etiquette and cleanliness",
+    ],
+    iconName: "Utensils",
+  },
+  {
+    id: "transportation",
+    title: "Transportation",
+    photoLabel: "School Transportation Photograph Placeholder",
+    photoSrc: "/images/facilities/transportation.jpg",
+    shortDescription:
+      "Organised school transportation supporting day scholars travelling between Shikaripura, nearby areas, and the school campus.",
+    detailedDescription:
+      "[Transportation Details — Editable: Route coverage, pickup/drop timings, bus attendant information, and transport enquiry guidelines.]",
+    highlights: [
+      "Dedicated transport service for day scholars",
+      "Structured route timings",
+      "[Route coverage details — Editable]",
+    ],
+    iconName: "Bus",
   },
   {
     id: "playground",
@@ -80,50 +115,5 @@ export const campusFacilities: CampusFacility[] = [
       "Daily active break and hostel evening play",
     ],
     iconName: "Sun",
-  },
-  {
-    id: "transportation",
-    title: "Transportation",
-    photoLabel: "School Transportation Photograph Placeholder",
-    shortDescription:
-      "Organised school transportation supporting day scholars travelling between Shikaripura, nearby areas, and the school campus.",
-    detailedDescription:
-      "[Transportation Details — Editable: Route coverage, pickup/drop timings, bus attendant information, and transport enquiry guidelines.]",
-    highlights: [
-      "Dedicated transport service for day scholars",
-      "Structured route timings",
-      "[Route coverage details — Editable]",
-    ],
-    iconName: "Bus",
-  },
-  {
-    id: "cctv-surveillance",
-    title: "CCTV Surveillance",
-    photoLabel: "Campus Security & CCTV Monitoring Space Placeholder",
-    shortDescription:
-      "Campus-wide CCTV surveillance supporting student safety, disciplined movement, and continuous monitoring across key campus areas.",
-    detailedDescription:
-      "[CCTV Surveillance Details — Editable: Coverage across campus entry points, corridors, and common zones managed under school safety protocols.]",
-    highlights: [
-      "Continuous monitoring of key campus zones",
-      "Supports student and residential safety",
-      "Supervised campus entry and visitor discipline",
-    ],
-    iconName: "Camera",
-  },
-  {
-    id: "dining-hall",
-    title: "Dining Hall",
-    photoLabel: "Dining Hall Photograph Placeholder",
-    shortDescription:
-      "A clean, spacious dining hall serving freshly prepared meals for residential students in an orderly, hygienic setting.",
-    detailedDescription:
-      "[Dining Hall Details — Editable: Meal timings, hygiene standards, seating arrangement, and weekly vegetarian/balanced menu notes.]",
-    highlights: [
-      "Hygienic and orderly meal environment",
-      "Scheduled nutritious meals for hostel residents",
-      "Supervised dining etiquette and cleanliness",
-    ],
-    iconName: "Utensils",
   },
 ];

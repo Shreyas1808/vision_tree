@@ -40,8 +40,13 @@ export function ImagePlaceholder({
           src={src}
           alt={alt || label}
           fill
+          unoptimized={src.startsWith("/api/")}
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-          className="object-cover"
+          className={
+            variant === "portrait"
+              ? "object-cover object-top"
+              : "object-cover"
+          }
         />
       </div>
     );

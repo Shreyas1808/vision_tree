@@ -8,9 +8,8 @@ import {
   HelpCircle,
   IndianRupee,
 } from "lucide-react";
-import { admissionsInfo } from "@/data/admissions";
 import { admissionClassOptions } from "@/data/academics";
-import { schoolInfo } from "@/data/school";
+import { getSiteContent } from "@/lib/cms";
 import { PageBanner } from "@/components/sections/PageBanner";
 import { SectionHeading } from "@/components/sections/SectionHeading";
 import { AdmissionEnquiryForm } from "@/components/forms/AdmissionEnquiryForm";
@@ -21,7 +20,10 @@ export const metadata: Metadata = {
     "Admission information and online enquiry form for LKG, UKG, and 1st to 7th Standard (Day Scholar & Residential Hostel) at Vision Tree Residential School & College.",
 };
 
-export default function AdmissionsPage() {
+export default async function AdmissionsPage() {
+  const { admissions: admissionsInfo, school: schoolInfo } =
+    await getSiteContent();
+
   return (
     <>
       <PageBanner

@@ -1,13 +1,15 @@
 import Link from "next/link";
 import { Mail, MapPin, Phone, ExternalLink } from "lucide-react";
-import { schoolInfo } from "@/data/school";
+import { schoolInfo as defaultSchoolInfo } from "@/data/school";
+import type { SiteContent } from "@/lib/cms";
 import { SchoolLogo } from "@/components/layout/SchoolLogo";
 
 interface FooterProps {
   logoPath: string | null;
+  school?: SiteContent["school"];
 }
 
-export function Footer({ logoPath }: FooterProps) {
+export function Footer({ logoPath, school = defaultSchoolInfo }: FooterProps) {
   const currentYear = new Date().getFullYear();
 
   return (
@@ -20,10 +22,10 @@ export function Footer({ logoPath }: FooterProps) {
               <SchoolLogo logoPath={logoPath} size="md" variant="on-dark" />
               <div>
                 <h2 className="font-heading text-lg font-bold text-white">
-                  {schoolInfo.name}
+                  {school.name}
                 </h2>
                 <p className="text-xs text-academic-gold-light">
-                  {schoolInfo.groupName}
+                  {school.groupName}
                 </p>
               </div>
             </div>
@@ -119,9 +121,9 @@ export function Footer({ logoPath }: FooterProps) {
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-academic-gold" aria-hidden="true" />
                 <div>
-                  <p>{schoolInfo.locationShort}</p>
+                  <p>{school.locationShort}</p>
                   <a
-                    href={schoolInfo.googleMapsUrl}
+                    href={school.googleMapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="mt-1 inline-flex items-center gap-1 text-xs font-semibold text-academic-gold-light underline-offset-4 hover:underline"
@@ -133,11 +135,11 @@ export function Footer({ logoPath }: FooterProps) {
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="h-4 w-4 shrink-0 text-academic-gold" aria-hidden="true" />
-                <span>{schoolInfo.contact.phone}</span>
+                <span>{school.contact.phone}</span>
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="h-4 w-4 shrink-0 text-academic-gold" aria-hidden="true" />
-                <span>{schoolInfo.contact.email}</span>
+                <span>{school.contact.email}</span>
               </li>
             </ul>
 
@@ -146,7 +148,7 @@ export function Footer({ logoPath }: FooterProps) {
                 Official Social Channels
               </p>
               <div className="mt-2 flex flex-wrap gap-2">
-                {schoolInfo.socialLinks.map((social) =>
+                {school.socialLinks.map((social) =>
                   social.url ? (
                     <a
                       key={social.label}
@@ -175,14 +177,17 @@ export function Footer({ logoPath }: FooterProps) {
         {/* Bottom bar */}
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/15 pt-6 text-xs text-warm-ivory/75 sm:flex-row">
           <p>
-            &copy; {currentYear} {schoolInfo.name}. All rights reserved.
+            &copy; {currentYear} {school.name}. All rights reserved.
           </p>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center gap-6">
             <Link href="/privacy-policy" className="transition-colors hover:text-academic-gold-light">
               Privacy Policy
             </Link>
             <Link href="/terms" className="transition-colors hover:text-academic-gold-light">
               Terms and Conditions
+            </Link>
+            <Link href="/admin" className="transition-colors hover:text-academic-gold-light">
+              Management Admin
             </Link>
           </div>
         </div>

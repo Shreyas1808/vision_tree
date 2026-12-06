@@ -2,32 +2,18 @@
 
 import { useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight, Expand, X } from "lucide-react";
-import {
-  galleryCategories,
-  GalleryCategory,
-  GalleryItem,
-  galleryItems,
-} from "@/data/gallery";
+import { galleryItems as defaultGalleryItems, type GalleryItem } from "@/data/gallery";
 import { ImagePlaceholder } from "@/components/placeholders/ImagePlaceholder";
 
-export function GalleryGrid() {
-  const [selectedCategory, setSelectedCategory] =
-    useState<GalleryCategory>("All");
+interface GalleryGridProps {
+  items?: GalleryItem[];
+}
+
+export function GalleryGrid({ items = defaultGalleryItems }: GalleryGridProps) {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
 
-  const filteredItems: GalleryItem[] =
-    selectedCategory === "All"
-      ? galleryItems
-      : galleryItems.filter((item) => item.category === selectedCategory);
-
   const activeItem =
-    activeIndex !== null && filteredItems[activeIndex]
-      ? filteredItems[activeIndex]
-      : null;
-
-  useEffect(() => {
-    setActiveIndex(null);
-  }, [selectedCategory]);
+    activeIndex !== null && items[activeIndex] ? items[activeIndex] : null;
 
   useEffect(() => {
     if (activeIndex === null) return;
@@ -35,53 +21,24 @@ export function GalleryGrid() {
       if (e.key === "Escape") setActiveIndex(null);
       if (e.key === "ArrowRight") {
         setActiveIndex((prev) =>
-          prev === null ? null : (prev + 1) % filteredItems.length
+          prev === null ? null : (prev + 1) % items.length
         );
       }
       if (e.key === "ArrowLeft") {
         setActiveIndex((prev) =>
-          prev === null
-            ? null
-            : (prev - 1 + filteredItems.length) % filteredItems.length
+          prev === null ? null : (prev - 1 + items.length) % items.length
         );
       }
     };
     window.addEventListener("keydown", handleKey);
     return () => window.removeEventListener("keydown", handleKey);
-  }, [activeIndex, filteredItems.length]);
+  }, [activeIndex, items.length]);
 
   return (
     <div>
-      {/* Category Filter Bar */}
-      <div
-        role="tablist"
-        aria-label="Gallery Categories"
-        className="flex flex-wrap items-center justify-center gap-2"
-      >
-        {galleryCategories.map((category) => {
-          const isSelected = selectedCategory === category;
-          return (
-            <button
-              key={category}
-              type="button"
-              role="tab"
-              aria-selected={isSelected}
-              onClick={() => setSelectedCategory(category)}
-              className={`rounded-md px-4 py-2 text-xs font-semibold transition-colors sm:text-sm ${
-                isSelected
-                  ? "bg-forest-teal text-white shadow-xs"
-                  : "border border-academic-gold/35 bg-white text-forest-teal hover:bg-warm-ivory-soft"
-              }`}
-            >
-              {category}
-            </button>
-          );
-        })}
-      </div>
-
       {/* Gallery Grid */}
-      <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {filteredItems.map((item, idx) => (
+      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {items.map((item, idx) => (
           <article
             key={item.id}
             className="group flex flex-col overflow-hidden rounded-xl border border-academic-gold/30 bg-white shadow-xs transition-shadow hover:shadow-md"
@@ -167,7 +124,7 @@ export function GalleryGrid() {
 
             <div className="mt-4 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
               <p className="text-sm text-ink-muted">{activeItem.caption}</p>
-              {filteredItems.length > 1 && (
+              {items.length > 1 && (
                 <div className="flex items-center gap-2 self-end sm:self-auto">
                   <button
                     type="button"
@@ -175,8 +132,7 @@ export function GalleryGrid() {
                       setActiveIndex((prev) =>
                         prev === null
                           ? 0
-                          : (prev - 1 + filteredItems.length) %
-                            filteredItems.length
+                          : (prev - 1 + items.length) % items.length
                       )
                     }
                     aria-label="Previous item"
@@ -189,7 +145,7 @@ export function GalleryGrid() {
                     type="button"
                     onClick={() =>
                       setActiveIndex((prev) =>
-                        prev === null ? 0 : (prev + 1) % filteredItems.length
+                        prev === null ? 0 : (prev + 1) % items.length
                       )
                     }
                     aria-label="Next item"
