@@ -31,7 +31,7 @@ export const teachingFaculty: TeamMemberProfile[] = [
     responsibility: "KG Helpers",
     biography: "",
     photoLabel: "Shree Lakshmi S.",
-    photoSrc: "/images/team/faculty-01.jpg",
+    photoSrc: "/images/team/faculty-01.webp",
   },
   {
     id: "faculty-2",
@@ -41,7 +41,7 @@ export const teachingFaculty: TeamMemberProfile[] = [
     responsibility: "Physical Instructor",
     biography: "",
     photoLabel: "Jagadeesh",
-    photoSrc: "/images/team/faculty-02.jpg",
+    photoSrc: "/images/team/faculty-02.webp",
   },
   {
     id: "faculty-3",
@@ -51,7 +51,7 @@ export const teachingFaculty: TeamMemberProfile[] = [
     responsibility: "All Subjects – UKG",
     biography: "",
     photoLabel: "Shama Taj S.",
-    photoSrc: "/images/team/faculty-03.jpg",
+    photoSrc: "/images/team/faculty-03.webp",
   },
   {
     id: "faculty-4",
@@ -61,7 +61,7 @@ export const teachingFaculty: TeamMemberProfile[] = [
     responsibility: "Mathematics",
     biography: "",
     photoLabel: "Abhishek R.N.",
-    photoSrc: "/images/team/faculty-04.jpg",
+    photoSrc: "/images/team/faculty-04.webp",
   },
   {
     id: "faculty-5",
@@ -71,7 +71,7 @@ export const teachingFaculty: TeamMemberProfile[] = [
     responsibility: "All Subjects – LKG",
     biography: "",
     photoLabel: "Kavitha V.M.",
-    photoSrc: "/images/team/faculty-05.jpg",
+    photoSrc: "/images/team/faculty-05.webp",
   },
   {
     id: "faculty-6",
@@ -81,7 +81,7 @@ export const teachingFaculty: TeamMemberProfile[] = [
     responsibility: "Pre-KG",
     biography: "",
     photoLabel: "Chaithra M.",
-    photoSrc: "/images/team/faculty-06.jpg",
+    photoSrc: "/images/team/faculty-06.webp",
   },
   {
     id: "faculty-7",
@@ -91,7 +91,7 @@ export const teachingFaculty: TeamMemberProfile[] = [
     responsibility: "All Subjects – LKG Achievers",
     biography: "",
     photoLabel: "Prema K.J.",
-    photoSrc: "/images/team/faculty-07.jpg",
+    photoSrc: "/images/team/faculty-07.webp",
   },
   {
     id: "faculty-8",
@@ -101,7 +101,7 @@ export const teachingFaculty: TeamMemberProfile[] = [
     responsibility: "6th Maths & Chemistry, 7th Maths",
     biography: "",
     photoLabel: "Muktha",
-    photoSrc: "/images/team/faculty-08.jpg",
+    photoSrc: "/images/team/faculty-08.webp",
   },
   {
     id: "faculty-9",
@@ -111,7 +111,7 @@ export const teachingFaculty: TeamMemberProfile[] = [
     responsibility: "Kannada, Hindi",
     biography: "",
     photoLabel: "Deepa K.B.",
-    photoSrc: "/images/team/faculty-09.jpg",
+    photoSrc: "/images/team/faculty-09.webp",
   },
   {
     id: "faculty-10",
@@ -121,7 +121,7 @@ export const teachingFaculty: TeamMemberProfile[] = [
     responsibility: "Mathematics, Science",
     biography: "",
     photoLabel: "Sunitha C.P.",
-    photoSrc: "/images/team/faculty-10.jpg",
+    photoSrc: "/images/team/faculty-10.webp",
   },
   {
     id: "faculty-11",
@@ -131,7 +131,7 @@ export const teachingFaculty: TeamMemberProfile[] = [
     responsibility: "Social Studies and Kannada",
     biography: "",
     photoLabel: "Nagarathna B.",
-    photoSrc: "/images/team/faculty-11.jpg",
+    photoSrc: "/images/team/faculty-11.webp",
   },
   {
     id: "faculty-12",
@@ -141,7 +141,7 @@ export const teachingFaculty: TeamMemberProfile[] = [
     responsibility: "English",
     biography: "",
     photoLabel: "Ashwini",
-    photoSrc: "/images/team/faculty-12.jpg",
+    photoSrc: "/images/team/faculty-12.webp",
   },
   {
     id: "faculty-13",
@@ -151,7 +151,7 @@ export const teachingFaculty: TeamMemberProfile[] = [
     responsibility: "Kannada, Hindi",
     biography: "",
     photoLabel: "Manjula",
-    photoSrc: "/images/team/faculty-13.jpg",
+    photoSrc: "/images/team/faculty-13.webp",
   },
   {
     id: "faculty-14",
@@ -161,7 +161,7 @@ export const teachingFaculty: TeamMemberProfile[] = [
     responsibility: "Kannada",
     biography: "",
     photoLabel: "Kannika S.S.",
-    photoSrc: "/images/team/faculty-14.jpg",
+    photoSrc: "/images/team/faculty-14.webp",
   },
   {
     id: "faculty-15",
@@ -171,7 +171,7 @@ export const teachingFaculty: TeamMemberProfile[] = [
     responsibility: "EVS, Science, Physics",
     biography: "",
     photoLabel: "Anjali A.D.",
-    photoSrc: "/images/team/faculty-15.jpg",
+    photoSrc: "/images/team/faculty-15.webp",
   },
   {
     id: "faculty-16",
@@ -181,7 +181,7 @@ export const teachingFaculty: TeamMemberProfile[] = [
     responsibility: "",
     biography: "",
     photoLabel: "Teaching Faculty",
-    photoSrc: "/images/team/faculty-16.jpg",
+    photoSrc: "/images/team/faculty-16.webp",
   },
   {
     id: "faculty-17",
@@ -191,7 +191,7 @@ export const teachingFaculty: TeamMemberProfile[] = [
     responsibility: "EVS, Maths, Science",
     biography: "",
     photoLabel: "Shafika",
-    photoSrc: "/images/team/faculty-17.jpg",
+    photoSrc: "/images/team/faculty-17.webp",
   },
   {
     id: "faculty-18",
@@ -201,7 +201,7 @@ export const teachingFaculty: TeamMemberProfile[] = [
     responsibility: "",
     biography: "",
     photoLabel: "Teaching Faculty",
-    photoSrc: "/images/team/faculty-18.jpg",
+    photoSrc: "/images/team/faculty-18.webp",
   },
 ];
 

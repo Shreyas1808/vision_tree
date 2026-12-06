@@ -57,7 +57,7 @@ export const campusFacilities: CampusFacility[] = [
     id: "computer-lab",
     title: "Computer Laboratory",
     photoLabel: "Computer Laboratory Photograph Placeholder",
-    photoSrc: "/images/facilities/computer-lab.jpg",
+    photoSrc: "/images/facilities/computer-lab.webp",
     shortDescription:
       "A dedicated computer laboratory introducing students to foundational digital literacy, guided computing practice, and safe technology use.",
     detailedDescription:
@@ -73,7 +73,7 @@ export const campusFacilities: CampusFacility[] = [
     id: "dining-hall",
     title: "Dining Hall",
     photoLabel: "Dining Hall Photograph Placeholder",
-    photoSrc: "/images/facilities/dining-hall.jpg",
+    photoSrc: "/images/facilities/dining-hall.webp",
     shortDescription:
       "A clean, spacious dining hall serving freshly prepared meals for residential students in an orderly, hygienic setting.",
     detailedDescription:
@@ -89,7 +89,7 @@ export const campusFacilities: CampusFacility[] = [
     id: "transportation",
     title: "Transportation",
     photoLabel: "School Transportation Photograph Placeholder",
-    photoSrc: "/images/facilities/transportation.jpg",
+    photoSrc: "/images/facilities/transportation.webp",
     shortDescription:
       "Organised school transportation supporting day scholars travelling between Shikaripura, nearby areas, and the school campus.",
     detailedDescription:

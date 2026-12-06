@@ -32,7 +32,7 @@ export const galleryItems: GalleryItem[] = [
     caption: "Front view of Vision Tree Residential School & College campus in Shikaripura.",
     altPlaceholder: "Vision Tree Residential School & College main campus exterior in Shikaripura",
     aspectRatio: "4/3",
-    src: "/images/campus/school-hero.jpg",
+    src: "/images/campus/school-hero.webp",
   },
   {
     id: "gal-campus-2",
@@ -41,7 +41,7 @@ export const galleryItems: GalleryItem[] = [
     caption: "Serene wall mural welcoming students and visitors at the school entrance.",
     altPlaceholder: "Vision Tree campus entrance and wall mural",
     aspectRatio: "4/3",
-    src: "/images/gallery/campus-entrance-mural.jpg",
+    src: "/images/gallery/campus-entrance-mural.webp",
   },
   {
     id: "gal-classroom-1",
@@ -50,7 +50,7 @@ export const galleryItems: GalleryItem[] = [
     caption: "Bright, engaging Kindergarten classroom designed for LKG and UKG learners.",
     altPlaceholder: "LKG and UKG classroom interior at Vision Tree Residential School & College",
     aspectRatio: "4/3",
-    src: "/images/gallery/kindergarten-classroom.jpg",
+    src: "/images/gallery/kindergarten-classroom.webp",
   },
   {
     id: "gal-classroom-2",
@@ -59,7 +59,7 @@ export const galleryItems: GalleryItem[] = [
     caption: "Primary students engaged in structured classroom learning.",
     altPlaceholder: "Primary classes 1st to 7th Standard classroom",
     aspectRatio: "4/3",
-    src: "/images/academics/classroom-learning.jpg",
+    src: "/images/academics/classroom-learning.webp",
   },
   {
     id: "gal-computer-1",
@@ -68,7 +68,7 @@ export const galleryItems: GalleryItem[] = [
     caption: "Dedicated computer laboratory equipped with workstations for hands-on digital learning.",
     altPlaceholder: "Computer laboratory workstations for student digital literacy",
     aspectRatio: "4/3",
-    src: "/images/facilities/computer-lab.jpg",
+    src: "/images/facilities/computer-lab.webp",
   },
   {
     id: "gal-smart-class-1",
@@ -77,7 +77,7 @@ export const galleryItems: GalleryItem[] = [
     caption: "Interactive digital display board supporting visual and technology-enabled classroom lessons.",
     altPlaceholder: "Smart Class interactive panel at Vision Tree Residential School & College",
     aspectRatio: "4/3",
-    src: "/images/gallery/smart-class.jpg",
+    src: "/images/gallery/smart-class.webp",
   },
   {
     id: "gal-playground-1",
@@ -102,7 +102,7 @@ export const galleryItems: GalleryItem[] = [
     caption: "Spacious central campus courtyard used for morning assemblies and school gatherings.",
     altPlaceholder: "Morning assembly and school event courtyard at Vision Tree Residential School & College",
     aspectRatio: "4/3",
-    src: "/images/gallery/assembly-courtyard.jpg",
+    src: "/images/gallery/assembly-courtyard.webp",
   },
   {
     id: "gal-activities-1",
@@ -119,7 +119,7 @@ export const galleryItems: GalleryItem[] = [
     caption: "Clean and spacious dining hall where students share freshly prepared meals.",
     altPlaceholder: "Clean and spacious dining hall for residential students",
     aspectRatio: "4/3",
-    src: "/images/facilities/dining-hall.jpg",
+    src: "/images/facilities/dining-hall.webp",
   },
   {
     id: "gal-drinking-water-1",
@@ -128,6 +128,6 @@ export const galleryItems: GalleryItem[] = [
     caption: "Dedicated purified drinking water station accessible to students on campus.",
     altPlaceholder: "Drinking water station at Vision Tree Residential School & College",
     aspectRatio: "4/3",
-    src: "/images/gallery/drinking-water-space.jpg",
+    src: "/images/gallery/drinking-water-space.webp",
   },
 ];
